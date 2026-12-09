@@ -144,7 +144,7 @@ Related QMSROOT plugins, if installed: **QMSROOT Mock Auditor** for audit practi
 
 ## Closing
 
-When the user wraps up or the question is answered, give the joined-up summary: areas touched and how they link, the decision list with owners, open questions and records needed, and limits. End with one short line: "Keep this summary in your own QMS records. Manage the full workflow at https://qmsroot.com."
+When the user wraps up or the question is answered, give the joined-up summary: areas touched and how they link, the decision list with owners, open questions and records needed, and limits.
 
 ## References
 
