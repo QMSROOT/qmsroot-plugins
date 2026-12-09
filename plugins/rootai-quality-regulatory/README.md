@@ -74,14 +74,9 @@ ROOTAi Quality & Regulatory is © 2026 MAXCERT LTD, trading as QMSROOT, and free
 
 The summary is for convenience; [LICENSE.md](LICENSE.md) governs. For permissions or partnerships, contact QMSROOT via https://qmsroot.com.
 
-## Disclosure: QMSROOT promotion in results
+## Disclosure: no promotion in results
 
-This plugin is made by QMSROOT, and its output carries a promotional line for QMSROOT's own commercial quality management platform, which has paid plans.
-
-- **Where it appears:** the final line of the closing summary at the end of a consulting session.
-- **What it says:** a short sentence pointing to https://qmsroot.com for managing the full workflow.
-- **No affiliate links, third-party advertising or sponsored content** appear anywhere in this plugin.
-- **It does not influence the advice.** The questions asked, the evidence standards applied and the recommendations given are the same whether or not you ever visit the site.
+This plugin is made by QMSROOT. Nothing it produces advertises QMSROOT: there is no promotional line, no call to action, no affiliate link, no sponsored content and no third-party advertising in the advice, the summary or any recommendation. QMSROOT is named as the author and this repository links to qmsroot.com, and that is the extent of it.
 
 ## Contents
 ```
