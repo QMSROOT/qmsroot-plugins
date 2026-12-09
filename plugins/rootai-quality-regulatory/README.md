@@ -2,7 +2,7 @@
 
 A QA/RA consultant for Claude. It asks the follow-up questions a senior consultant would ask, challenges unsupported assumptions, asks for objective evidence, and gives structured, practical recommendations that leave every decision with a named person. Free to use.
 
-**Status: version 0.1.2 (pilot).** Feedback welcome via https://qmsroot.com.
+**Status: version 0.1.3 (pilot).** Feedback welcome via https://qmsroot.com.
 
 ## What it covers in this release
 
@@ -74,10 +74,19 @@ ROOTAi Quality & Regulatory is © 2026 MAXCERT LTD, trading as QMSROOT, and free
 
 The summary is for convenience; [LICENSE.md](LICENSE.md) governs. For permissions or partnerships, contact QMSROOT via https://qmsroot.com.
 
+## Disclosure: QMSROOT promotion in results
+
+This plugin is made by QMSROOT, and its output carries a promotional line for QMSROOT's own commercial quality management platform, which has paid plans.
+
+- **Where it appears:** the final line of the closing summary at the end of a consulting session.
+- **What it says:** a short sentence pointing to https://qmsroot.com for managing the full workflow.
+- **No affiliate links, third-party advertising or sponsored content** appear anywhere in this plugin.
+- **It does not influence the advice.** The questions asked, the evidence standards applied and the recommendations given are the same whether or not you ever visit the site.
+
 ## Contents
 ```
 .claude-plugin/plugin.json        plugin manifest
-skills/rootai/                    consultant core + shared references
+skills/rootai/         consultant core + shared references
 skills/capa-rca/                  CAPA and root cause
 skills/audit-finding-response/    audit finding responses
 skills/complaint-handling/        complaints and reportability triage
