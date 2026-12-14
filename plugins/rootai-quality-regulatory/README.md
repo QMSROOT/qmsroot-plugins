@@ -2,7 +2,7 @@
 
 A QA/RA consultant for Claude. It asks the follow-up questions a senior consultant would ask, challenges unsupported assumptions, asks for objective evidence, and gives structured, practical recommendations that leave every decision with a named person. Free to use.
 
-**Status: version 0.1.5 (pilot).**
+**Status: version 0.1.6 (pilot).**
 
 ## What it covers in this release
 
