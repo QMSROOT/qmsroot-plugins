@@ -2,7 +2,7 @@
 
 A QA/RA consultant for Claude. It asks the follow-up questions a senior consultant would ask, challenges unsupported assumptions, asks for objective evidence, and gives structured, practical recommendations that leave every decision with a named person. Free to use.
 
-**Status: version 0.1.3 (pilot).** Feedback welcome via https://qmsroot.com.
+**Status: version 0.1.4 (pilot).**
 
 ## What it covers in this release
 
@@ -36,62 +36,31 @@ Planned: document control, ISO 13485 and ISO 9001 process design, EU MDR/IVDR, F
 - It is not a system of record: no record numbers, approvals, signatures, workflows or trackers. Drafts are labelled "Draft for your QMS, not a controlled record". Those functions belong in QMSROOT or your own QMS.
 - Without web access in your Claude session it cannot verify current requirements, and says so.
 
-## Installation
-
-### Claude (web, desktop and Cowork)
-- **From the Claude directory (once listed):** open **Customize → Plugins → Discover**, search for "ROOTAi Quality & Regulatory" and add it.
-- **Before it is listed:** upload the plugin file under **Customize → Plugins**. Upload options depend on your plan and organisation settings.
-
-### Claude Code
-```bash
-claude plugin marketplace add QMSROOT/qmsroot-mock-auditor
-claude plugin install rootai-quality-regulatory@qmsroot
-```
-
-### Check it works
+## Getting started
 Start a new conversation and say "I need QA/RA advice" or describe your case, for example "help me with a CAPA for a supplier issue". The consultant should ask what you need, the product type and the markets, then start asking about your case.
 
-Works alongside **QMSROOT Mock Auditor** (audit practice) and **QMSROOT Audit Checklist** (checklists); the consultant hands off to them when they are installed.
+Works alongside **QMSROOT Mock Auditor** (audit practice) and **QMSROOT Audit Checklist** (checklists); the consultant hands off to them when they are available.
 
-## What the plugin runs and sends
-The plugin contains only instructions and reference text. It runs no scripts, installs no packages and sends no data to any service of ours. When you ask about regulatory requirements and your Claude session has web access, Claude searches and reads public official websites; your documents are not sent to them. Documents you upload are handled by Claude like any other conversation content.
+## What it runs and sends
+The plugin is only instructions and reference text. It executes no code and sends your material to no service of ours. When you ask about regulatory requirements and your Claude session has web access, Claude searches and reads public official websites; your documents are not sent to them. Documents you upload are handled by Claude like any other conversation content.
 
 ## Limitations
 - AI-assisted advisory support. Not legal advice, not an audit or certification, and not a substitute for qualified professional or regulatory advice.
 - Professional validation of the methodology is pending.
 - Standards (ISO, IEC) are paywalled and are paraphrased unless you supply text from your own copy.
-- Framework facts are deliberately marked unverified until checked; see `skills/rootai/references/reference-status.md`.
+- Framework facts are deliberately marked unverified until checked; the reference notes inside the plugin say which.
 - Anonymise everything you share. Your organisation's AI policy applies.
 
 ## Licence
-ROOTAi Quality & Regulatory is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (see [LICENSE.md](LICENSE.md)). In short:
+ROOTAi Quality & Regulatory is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (supplied with the plugin). In short:
 
-- **You may** install and use it for free, as an individual, employee, auditor, consultant or commercial organisation, including while delivering your own paid consulting or training. You may use the drafts you create however you like, after your own professional review.
+- **You may** use it for free, as an individual, employee, auditor, consultant or commercial organisation, including while delivering your own paid consulting or training. You may use the drafts you create however you like, after your own professional review.
 - **You may not** sell it, rebrand it, hand it out as part of a paid product, course or service, or publish modified versions without written permission from QMSROOT.
-- **QMSROOT keeps** its copyright and the QMSROOT and ROOTAi branding; notices and links must stay intact.
+- **QMSROOT keeps** its copyright and the QMSROOT and ROOTAi branding; notices must stay intact.
 - **Advisory support only:** it is not a certification, audit or regulatory-compliance guarantee.
 - **Separately licensed:** the QMSROOT platform, backend intelligence and integrations are not covered by this licence.
 
-The summary is for convenience; [LICENSE.md](LICENSE.md) governs. For permissions or partnerships, contact QMSROOT via https://qmsroot.com.
+The summary is for convenience; the licence text itself governs.
 
-## Disclosure: no promotion in results
-
-This plugin is made by QMSROOT. Nothing it produces advertises QMSROOT: there is no promotional line, no call to action, no affiliate link, no sponsored content and no third-party advertising in the advice, the summary or any recommendation. QMSROOT is named as the author and this repository links to qmsroot.com, and that is the extent of it.
-
-## Contents
-```
-.claude-plugin/plugin.json        plugin manifest
-skills/rootai/         consultant core + shared references
-skills/capa-rca/                  CAPA and root cause
-skills/audit-finding-response/    audit finding responses
-skills/complaint-handling/        complaints and reportability triage
-skills/pms-vigilance/             PMS, vigilance, field actions
-skills/supplier-quality/          supplier controls
-skills/risk-management/           risk file links
-skills/audit-management/          audit programme and readiness
-skills/regulatory-sources/        sourced regulatory answers
-LICENSE.md                        QMSROOT Free-Use Licence
-```
-
----
-More at https://qmsroot.com
+## Disclosure
+Made by QMSROOT. Its output carries no promotional line, call to action, affiliate link, sponsored content or third-party advertising.

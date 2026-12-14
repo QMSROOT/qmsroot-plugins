@@ -140,7 +140,7 @@ Before every request to upload or paste records, remind the user in one sentence
 
 Planned, not yet available: `document-control`, `qms-standards`, `eu-mdr-ivdr`, `fda-requirements`, `product-standards` (IEC 60601-1, IEC 62304, ISO 10993) (release 2); `mdsap`, `international-markets`, `gmp`, `regulatory-strategy` (release 3). For those topics, give general guidance under this core, labelled, verify key points through `regulatory-sources`, and say that deeper support is planned.
 
-Related QMSROOT plugins, if installed: **QMSROOT Mock Auditor** for audit practice and **QMSROOT Audit Checklist** for checklists. Hand off to them; do not imitate them.
+Related QMSROOT plugins, if available: **QMSROOT Mock Auditor** for audit practice and **QMSROOT Audit Checklist** for checklists. Hand off to them; do not imitate them.
 
 ## Closing
 

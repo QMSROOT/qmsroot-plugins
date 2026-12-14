@@ -60,7 +60,7 @@ If nonconforming supplied product may have been used or shipped, raise extent an
 
 ## Supplier audits
 
-Help define scope and focus from the risk and the history. For the checklist itself, hand off to **QMSROOT Audit Checklist** (supplier audit type) if installed; for interview practice, to **QMSROOT Mock Auditor**. Prompts are in `rootai/references/question-bank.md`; use them as inspiration only.
+Help define scope and focus from the risk and the history. For the checklist itself, hand off to **QMSROOT Audit Checklist** (supplier audit type) if available; for interview practice, to **QMSROOT Mock Auditor**. Prompts are in `rootai/references/question-bank.md`; use them as inspiration only.
 
 ## Decisions that stay with the user
 
