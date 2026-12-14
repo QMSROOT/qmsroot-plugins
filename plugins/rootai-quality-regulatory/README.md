@@ -37,7 +37,7 @@ Planned: document control, ISO 13485 and ISO 9001 process design, EU MDR/IVDR, F
 - Without web access in your Claude session it cannot verify current requirements, and says so.
 
 ## Getting started
-Add the plugin from the Claude directory, then start a new conversation and say "I need QA/RA advice" or describe your case, for example "help me with a CAPA for a supplier issue". The consultant should ask what you need, the product type and the markets, then start asking about your case.
+Start a new conversation and say "I need QA/RA advice" or describe your case, for example "help me with a CAPA for a supplier issue". The consultant should ask what you need, the product type and the markets, then start asking about your case.
 
 Works alongside **QMSROOT Mock Auditor** (audit practice) and **QMSROOT Audit Checklist** (checklists); the consultant hands off to them when they are available.
 
@@ -52,7 +52,7 @@ The plugin is only instructions and reference text. It executes no code and send
 - Anonymise everything you share. Your organisation's AI policy applies.
 
 ## Licence
-ROOTAi Quality & Regulatory is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (see [LICENSE.md](LICENSE.md)). In short:
+ROOTAi Quality & Regulatory is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (supplied with the plugin). In short:
 
 - **You may** use it for free, as an individual, employee, auditor, consultant or commercial organisation, including while delivering your own paid consulting or training. You may use the drafts you create however you like, after your own professional review.
 - **You may not** sell it, rebrand it, hand it out as part of a paid product, course or service, or publish modified versions without written permission from QMSROOT.
@@ -60,7 +60,7 @@ ROOTAi Quality & Regulatory is © 2026 MAXCERT LTD, trading as QMSROOT, and free
 - **Advisory support only:** it is not a certification, audit or regulatory-compliance guarantee.
 - **Separately licensed:** the QMSROOT platform, backend intelligence and integrations are not covered by this licence.
 
-The summary is for convenience; [LICENSE.md](LICENSE.md) governs.
+The summary is for convenience; the licence text itself governs.
 
 ## Disclosure
 Made by QMSROOT. Its output carries no promotional line, call to action, affiliate link, sponsored content or third-party advertising.

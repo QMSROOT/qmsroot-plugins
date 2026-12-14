@@ -2,9 +2,9 @@
 
 Claude plugins from QMSROOT (MAXCERT LTD) for quality and regulatory professionals.
 
-| Plugin | Folder | What it is |
-|---|---|---|
-| ROOTAi Quality & Regulatory | `plugins/rootai-quality-regulatory` | A QA/RA consultant: CAPA, audit findings, complaints, PMS and vigilance, supplier quality, risk management, sourced regulatory answers |
+| Plugin | What it is |
+|---|---|
+| ROOTAi Quality & Regulatory | A QA/RA consultant: CAPA, audit findings, complaints, PMS and vigilance, supplier quality, risk management, sourced regulatory answers |
 
 Two earlier plugins live in their own repositories: QMSROOT Mock Auditor and QMSROOT Audit Checklist.
 
@@ -14,4 +14,4 @@ ROOTAi reuses the CAPA methodology and grading notes from the Mock Auditor and t
 
 ## Licence
 
-Each plugin carries its own `LICENSE.md` (QMSROOT Free-Use Licence). © 2026 MAXCERT LTD, trading as QMSROOT.
+Each plugin carries its own copy of the QMSROOT Free-Use Licence. © 2026 MAXCERT LTD, trading as QMSROOT.
