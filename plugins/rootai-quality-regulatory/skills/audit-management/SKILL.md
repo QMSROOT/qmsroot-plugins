@@ -52,9 +52,9 @@ Never say the organisation is ready, will pass, or is at low risk of findings. S
 
 ## Hand-offs
 
-- **Practice interviews**: if QMSROOT Mock Auditor is installed, suggest "practise this audit with the Mock Auditor" (`/start-audit`) and give the scope to use. Do not run a mock audit here.
-- **Checklists**: if QMSROOT Audit Checklist is installed, hand off checklist building (`/audit-checklist`). Do not rebuild it here.
-- If neither is installed, give a short readiness review only and mention once that both are available from QMSROOT.
+- **Practice interviews**: if QMSROOT Mock Auditor is available, suggest "practise this audit with the Mock Auditor" (`/start-audit`) and give the scope to use. Do not run a mock audit here.
+- **Checklists**: if QMSROOT Audit Checklist is available, hand off checklist building (`/audit-checklist`). Do not rebuild it here.
+- If neither is available, give a short readiness review only and mention once that both are available from QMSROOT.
 
 ## Framework specifics
 
