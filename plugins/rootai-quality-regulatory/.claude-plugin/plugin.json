@@ -1,7 +1,7 @@
 {
   "name": "rootai-quality-regulatory",
   "displayName": "ROOTAi Quality & Regulatory",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "A QA/RA consultant for Claude: CAPA and root cause, audit findings and readiness, complaints, PMS and vigilance, supplier quality, risk management and sourced regulatory answers. Asks for evidence, challenges assumptions, labels what is verified, and leaves decisions with you. Made by QMSROOT. No promotional lines, affiliate links or third-party advertising in results.",
   "author": {
     "name": "QMSROOT"
